@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Comrade Suleiman Naim Gambo | Official Author Profile</title>
+
+  <meta name="description" content="Discover the biography, education, publications and leadership experience of Comrade Suleiman Naim Gambo, Nigerian author of Turning Campus Ideas into Reality.">
+
+  <link rel="canonical" href="https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html">
+
+  <meta property="og:title" content="Comrade Suleiman Naim Gambo | Author">
+  <meta property="og:description" content="Official author profile of Comrade Suleiman Naim Gambo, Nigerian author and Economics graduate.">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="https://naimsuleiman2-commits.github.io/turning-campus-ideas/author-photo.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "Comrade Suleiman Naim Gambo - Official Author Profile",
+    "url": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html#person",
+      "name": "Suleiman Naim Gambo",
+      "alternateName": "Comrade Suleiman Naim Gambo",
+      "description": "Nigerian author, Economics graduate and youth development advocate.",
+      "image": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author-photo.jpg",
+      "nationality": {
+        "@type": "Country",
+        "name": "Nigeria"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Nasarawa State University, Keffi"
+      },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61571413841611",
+        "https://www.instagram.com/ni_4042/",
+        "https://ng.linkedin.com/in/suleiman-naim-a30a9a2aa",
+        "https://github.com/naimsuleiman2-commits"
+      ],
+      "author": {
+        "@type": "Book",
+        "name": "Turning Campus Ideas into Reality",
+        "alternateName": "Turning Campus Ideas into Reality: A Practical Guide for Nigerian Student Entrepreneurship and Innovation",
+        "datePublished": "2026-09-19"
+      }
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f5ef;
+      color: #202b3c;
+      line-height: 1.8;
+    }
+
+    header {
+      background: #101f38;
+      color: white;
+      text-align: center;
+      padding: 55px 20px;
+      border-bottom: 5px solid #c9a34b;
+    }
+
+    header h1 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #e4d5ad;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .profile {
+      background: white;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+      text-align: center;
+    }
+
+    .profile img {
+      width: 190px;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #c9a34b;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #101f38;
+      margin: 25px 0 12px;
+    }
+
+    .gold {
+      color: #a47d28;
+      font-weight: bold;
+    }
+
+    .book {
+      background: #101f38;
+      color: white;
+      padding: 28px;
+      border-radius: 10px;
+      margin-top: 30px;
+    }
+
+    .book h2 {
+      color: #e4c77e;
+      margin-top: 0;
+    }
+
+    a {
+      color: #a47d28;
+      font-weight: bold;
+    }
+
+    .button {
+      display: inline-block;
+      background: #c9a34b;
+      color: #101f38;
+      padding: 12px 22px;
+      margin-top: 18px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      background: #101f38;
+      color: white;
+      padding: 25px;
+      margin-top: 50px;
+    }
+
+    @media(max-width: 600px) {
+      header h1 {
+        font-size: 24px;
+      }
+
+      .profile {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Comrade Suleiman Naim Gambo</h1>
+  <p>Author | Economics Graduate | Youth Development Advocate</p>
+</header>
+
+<main>
+
+  <section class="profile">
+
+    <img src="author-photo.jpg"
+         alt="Comrade Suleiman Naim Gambo">
+
+    <h2>About the Author</h2>
+
+    <p>
+      <strong>Comrade Suleiman Naim Gambo</strong> is a Nigerian author,
+      Economics graduate, youth development advocate and student
+      leadership enthusiast.
+    </p>
+
+    <p>
+      He studied Economics at <strong>Nasarawa State University, Keffi</strong>,
+      graduating on 29 October 2026.
+    </p>
+
+    <p>
+      His interests include entrepreneurship, innovation, leadership,
+      public policy and youth development. Through writing and involvement
+      in student-focused initiatives, he is committed to encouraging young
+      people to recognise opportunities and turn ideas into practical outcomes.
+    </p>
+
+    <p>
+      He has also been involved in student leadership and youth-focused
+      initiatives, including serving as Director of Special Duties,
+      NANS JCC Nasarawa State.
+    </p>
+
+  </section>
+
+  <section class="book">
+
+    <h2>His First Published Book</h2>
+
+    <p class="gold">Turning Campus Ideas into Reality</p>
+
+    <p>
+      A Practical Guide for Nigerian Student Entrepreneurship and Innovation.
+    </p>
+
+    <p>
+      Published on 19 September 2026, while he was still an undergraduate
+      student, the book encourages students to develop entrepreneurial
+      thinking, identify opportunities and explore practical innovation.
+    </p>
+
+    <a class="button"
+       href="turning-campus-ideas-into-reality.pdf">
+       Read the Book
+    </a>
+
+  </section>
+
+  <section>
+    <h2>Professional Profiles</h2>
+
+    <p>
+      <a href="https://www.linkedin.com/in/suleiman-naim-a30a9a2aa">
+        LinkedIn
+      </a>
+    </p>
+
+    <p>
+      <a href="https://www.facebook.com/profile.php?id=61571413841611">
+        Facebook
+      </a>
+    </p>
+
+    <p>
+      <a href="https://www.instagram.com/ni_4042/">
+        Instagram
+      </a>
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+
+    <p>Email: naimsuleiman2@gmail.com</p>
+
+    <p>
+      <a href="https://wa.me/2348118952721">
+        Contact via WhatsApp
+      </a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Comrade Suleiman Naim Gambo. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
