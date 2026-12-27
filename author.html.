@@ -1,54 +1,186 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Comrade Suleiman Naim Gambo | Official Author Profile</title>
+  <title>Comrade Suleiman Naim Gambo | Official Biography, Author & Entrepreneur</title>
 
-  <meta name="description" content="Discover the biography, education, publications and leadership experience of Comrade Suleiman Naim Gambo, Nigerian author of Turning Campus Ideas into Reality.">
+  <meta name="description" content="Official biography of Comrade Suleiman Naim Gambo, Nigerian author, Economics graduate, entrepreneur, founder of NSG Global Enterprises and Campus Enterprise Hub (CEH), technology innovator and youth development advocate.">
+
+  <meta name="keywords" content="Suleiman Naim Gambo, Comrade Suleiman Naim Gambo, Nigerian Author, NSG Global Enterprises, Campus Enterprise Hub, CEH App, NSG AI, Turning Campus Ideas Into Reality, Economics Graduate, Youth Leader, Entrepreneur">
+
+  <meta name="author" content="Comrade Suleiman Naim Gambo">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#101f38">
 
   <link rel="canonical" href="https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html">
 
-  <meta property="og:title" content="Comrade Suleiman Naim Gambo | Author">
-  <meta property="og:description" content="Official author profile of Comrade Suleiman Naim Gambo, Nigerian author and Economics graduate.">
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="Comrade Suleiman Naim Gambo | Official Profile">
+  <meta property="og:description" content="Meet Comrade Suleiman Naim Gambo, Nigerian author, entrepreneur, Economics graduate, technology innovator and youth development advocate.">
   <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html">
   <meta property="og:image" content="https://naimsuleiman2-commits.github.io/turning-campus-ideas/author-photo.jpg">
+  <meta property="og:image:alt" content="Comrade Suleiman Naim Gambo">
 
+  <!-- TWITTER / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Comrade Suleiman Naim Gambo">
+  <meta name="twitter:description" content="Author, entrepreneur, Economics graduate, technology innovator and youth development advocate.">
+  <meta name="twitter:image" content="https://naimsuleiman2-commits.github.io/turning-campus-ideas/author-photo.jpg">
+
+  <!-- GOOGLE STRUCTURED DATA -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "name": "Comrade Suleiman Naim Gambo - Official Author Profile",
-    "url": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html",
-    "mainEntity": {
-      "@type": "Person",
-      "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html#person",
-      "name": "Suleiman Naim Gambo",
-      "alternateName": "Comrade Suleiman Naim Gambo",
-      "description": "Nigerian author, Economics graduate and youth development advocate.",
-      "image": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author-photo.jpg",
-      "nationality": {
-        "@type": "Country",
-        "name": "Nigeria"
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html#profile",
+        "url": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html",
+        "name": "Comrade Suleiman Naim Gambo - Official Biography",
+        "description": "Official professional biography of Comrade Suleiman Naim Gambo.",
+        "dateModified": "2026-12-27",
+        "mainEntity": {
+          "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html#person"
+        }
       },
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "Nasarawa State University, Keffi"
+      {
+        "@type": "Person",
+        "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html#person",
+        "name": "Suleiman Naim Gambo",
+        "alternateName": [
+          "Comrade Suleiman Naim Gambo",
+          "Comrd Suleiman Naim Gambo",
+          "Zannan Junior",
+          "Zannan Keffi"
+        ],
+        "url": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html",
+        "image": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author-photo.jpg",
+        "description": "Comrade Suleiman Naim Gambo is a Nigerian author, Economics graduate, entrepreneur, technology innovator, student leadership advocate and youth development advocate. He is the founder of NSG Global Enterprises and Campus Enterprise Hub (CEH), and is involved in the development of NSG AI.",
+        "nationality": {
+          "@type": "Country",
+          "name": "Nigeria"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Nasarawa State University, Keffi",
+          "url": "https://www.nsuk.edu.ng/"
+        },
+        "hasOccupation": [
+          {
+            "@type": "Occupation",
+            "name": "Entrepreneur"
+          },
+          {
+            "@type": "Occupation",
+            "name": "Author"
+          },
+          {
+            "@type": "Occupation",
+            "name": "Technology Innovator"
+          },
+          {
+            "@type": "Occupation",
+            "name": "Youth Development Advocate"
+          }
+        ],
+        "knowsAbout": [
+          "Entrepreneurship",
+          "Economics",
+          "Business Development",
+          "Student Innovation",
+          "Technology",
+          "Artificial Intelligence",
+          "Youth Development",
+          "Leadership",
+          "Public Policy",
+          "Digital Entrepreneurship"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=61571413841611",
+          "https://www.instagram.com/ni_4042/",
+          "https://ng.linkedin.com/in/suleiman-naim-a30a9a2aa",
+          "https://github.com/naimsuleiman2-commits"
+        ],
+        "email": "naimsuleiman2@gmail.com",
+        "founder": [
+          {
+            "@id": "https://campus-enterprise-hub-2.pages.dev/#organization"
+          },
+          {
+            "@id": "https://nsgai.pages.dev/#organization"
+          },
+          {
+            "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/#nsg-global"
+          }
+        ],
+        "subjectOf": [
+          {
+            "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/#book"
+          }
+        ]
       },
-      "sameAs": [
-        "https://www.facebook.com/profile.php?id=61571413841611",
-        "https://www.instagram.com/ni_4042/",
-        "https://ng.linkedin.com/in/suleiman-naim-a30a9a2aa",
-        "https://github.com/naimsuleiman2-commits"
-      ],
-      "author": {
+      {
+        "@type": "Organization",
+        "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/#nsg-global",
+        "name": "NSG Global Enterprises",
+        "description": "An entrepreneurial business founded by Suleiman Naim Gambo."
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://campus-enterprise-hub-2.pages.dev/#organization",
+        "name": "Campus Enterprise Hub",
+        "alternateName": "CEH",
+        "url": "https://campus-enterprise-hub-2.pages.dev/",
+        "description": "Campus Enterprise Hub is a digital entrepreneurship ecosystem connecting students, entrepreneurs and business owners through an integrated marketplace, affordable business advertising, mentorship, learning resources and business opportunities.",
+        "founder": {
+          "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html#person"
+        },
+        "sameAs": [
+          "https://campus-enterprise-hub-2.pages.dev/"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://campus-enterprise-hub-2.pages.dev/#application",
+        "name": "Campus Enterprise Hub (CEH) App",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Android, iOS",
+        "url": "https://campus-enterprise-hub-2.pages.dev/",
+        "description": "A mobile-friendly digital platform designed to connect students, entrepreneurs and business owners with marketplace services, advertising, mentorship, learning resources and business opportunities.",
+        "creator": {
+          "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html#person"
+        },
+        "publisher": {
+          "@id": "https://campus-enterprise-hub-2.pages.dev/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://nsgai.pages.dev/#organization",
+        "name": "NSG AI",
+        "url": "https://nsgai.pages.dev/",
+        "description": "An artificial intelligence technology initiative founded by Suleiman Naim Gambo.",
+        "founder": {
+          "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html#person"
+        }
+      },
+      {
         "@type": "Book",
-        "name": "Turning Campus Ideas into Reality",
-        "alternateName": "Turning Campus Ideas into Reality: A Practical Guide for Nigerian Student Entrepreneurship and Innovation",
-        "datePublished": "2026-09-19"
+        "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/#book",
+        "name": "Turning Campus Ideas Into Reality",
+        "alternateName": "Turning Campus Ideas Into Reality: A Practical Guide for Nigerian Student Entrepreneurship and Innovation",
+        "author": {
+          "@id": "https://naimsuleiman2-commits.github.io/turning-campus-ideas/author.html#person"
+        },
+        "datePublished": "2026-09-19",
+        "inLanguage": "en",
+        "genre": "Entrepreneurship and Education"
       }
-    }
+    ]
   }
   </script>
 
@@ -70,12 +202,12 @@
       background: #101f38;
       color: white;
       text-align: center;
-      padding: 55px 20px;
+      padding: 60px 20px;
       border-bottom: 5px solid #c9a34b;
     }
 
     header h1 {
-      font-size: 30px;
+      font-size: 32px;
       margin-bottom: 10px;
     }
 
@@ -83,15 +215,25 @@
       color: #e4d5ad;
     }
 
+    .tagline {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #fff;
+    }
+
     main {
-      max-width: 900px;
+      max-width: 950px;
       margin: 40px auto;
       padding: 0 20px;
     }
 
+    section {
+      margin-bottom: 30px;
+    }
+
     .profile {
       background: white;
-      padding: 35px;
+      padding: 38px;
       border-radius: 12px;
       box-shadow: 0 4px 18px rgba(0,0,0,0.07);
       text-align: center;
@@ -111,22 +253,50 @@
       margin: 25px 0 12px;
     }
 
-    .gold {
+    h3 {
       color: #a47d28;
+      margin: 22px 0 10px;
+    }
+
+    p {
+      margin-bottom: 13px;
+    }
+
+    ul {
+      padding-left: 24px;
+      margin: 12px 0 20px;
+    }
+
+    li {
+      margin-bottom: 12px;
+    }
+
+    .content-card {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    .gold {
+      color: #c9a34b;
       font-weight: bold;
     }
 
     .book {
       background: #101f38;
       color: white;
-      padding: 28px;
+      padding: 30px;
       border-radius: 10px;
-      margin-top: 30px;
     }
 
     .book h2 {
       color: #e4c77e;
       margin-top: 0;
+    }
+
+    .book p {
+      margin-bottom: 12px;
     }
 
     a {
@@ -138,26 +308,44 @@
       display: inline-block;
       background: #c9a34b;
       color: #101f38;
-      padding: 12px 22px;
+      padding: 12px 24px;
       margin-top: 18px;
       border-radius: 5px;
       text-decoration: none;
+    }
+
+    .button:hover {
+      background: #e4c77e;
+    }
+
+    .links p {
+      margin: 8px 0;
     }
 
     footer {
       text-align: center;
       background: #101f38;
       color: white;
-      padding: 25px;
+      padding: 28px 20px;
       margin-top: 50px;
+      border-top: 4px solid #c9a34b;
+    }
+
+    footer p {
+      margin-bottom: 5px;
     }
 
     @media(max-width: 600px) {
       header h1 {
-        font-size: 24px;
+        font-size: 25px;
       }
 
       .profile {
+        padding: 22px;
+      }
+
+      .content-card,
+      .book {
         padding: 22px;
       }
     }
@@ -168,105 +356,404 @@
 
 <header>
   <h1>Comrade Suleiman Naim Gambo</h1>
-  <p>Author | Economics Graduate | Youth Development Advocate</p>
+
+  <p>
+    Author | Entrepreneur | Economics Graduate |
+    Technology Innovator | Youth Development Advocate
+  </p>
+
+  <p class="tagline">
+    Leadership. Entrepreneurship. Innovation. Impact.
+  </p>
 </header>
 
 <main>
 
+  <!-- ABOUT THE AUTHOR -->
   <section class="profile">
 
-    <img src="author-photo.jpg"
-         alt="Comrade Suleiman Naim Gambo">
+    <img
+      src="author-photo.jpg"
+      alt="Official portrait of Comrade Suleiman Naim Gambo"
+      loading="eager"
+    >
 
     <h2>About the Author</h2>
 
     <p>
-      <strong>Comrade Suleiman Naim Gambo</strong> is a Nigerian author,
-      Economics graduate, youth development advocate and student
-      leadership enthusiast.
+      <strong>Comrade Suleiman Naim Gambo</strong> is a Nigerian
+      author, entrepreneur, Economics graduate, technology innovator,
+      student leader and youth development advocate committed to
+      promoting entrepreneurship, innovation, leadership and
+      opportunities for young people.
     </p>
 
     <p>
-      He studied Economics at <strong>Nasarawa State University, Keffi</strong>,
+      He studied Economics at
+      <strong>Nasarawa State University, Keffi</strong>,
       graduating on 29 October 2026.
     </p>
 
     <p>
-      His interests include entrepreneurship, innovation, leadership,
-      public policy and youth development. Through writing and involvement
-      in student-focused initiatives, he is committed to encouraging young
-      people to recognise opportunities and turn ideas into practical outcomes.
+      His professional interests span entrepreneurship,
+      business development, technology, innovation,
+      public policy, leadership and youth empowerment.
     </p>
 
     <p>
-      He has also been involved in student leadership and youth-focused
-      initiatives, including serving as Director of Special Duties,
-      NANS JCC Nasarawa State.
+      Through writing, entrepreneurship and youth-focused
+      initiatives, he encourages young people to identify
+      opportunities, develop practical skills and transform
+      ideas into meaningful outcomes.
     </p>
 
   </section>
 
-  <section class="book">
+  <!-- ENTREPRENEURSHIP -->
+  <section class="content-card">
 
-    <h2>His First Published Book</h2>
-
-    <p class="gold">Turning Campus Ideas into Reality</p>
+    <h2>Entrepreneurship and Business</h2>
 
     <p>
-      A Practical Guide for Nigerian Student Entrepreneurship and Innovation.
+      Suleiman Naim Gambo is the founder of
+      <strong>NSG Global Enterprises</strong>, an entrepreneurial
+      initiative through which he pursues business development,
+      enterprise and opportunities for growth.
     </p>
 
     <p>
-      Published on 19 September 2026, while he was still an undergraduate
-      student, the book encourages students to develop entrepreneurial
-      thinking, identify opportunities and explore practical innovation.
+      His entrepreneurial interests include empowering emerging
+      entrepreneurs, encouraging innovation and creating
+      opportunities for sustainable business development.
     </p>
 
-    <a class="button"
-       href="turning-campus-ideas-into-reality.pdf">
-       Read the Book
+  </section>
+
+  <!-- CAMPUS ENTERPRISE HUB -->
+  <section class="content-card">
+
+    <h2>Campus Enterprise Hub (CEH)</h2>
+
+    <p>
+      <strong>Campus Enterprise Hub (CEH)</strong> is a digital
+      entrepreneurship and business-support platform founded
+      by Suleiman Naim Gambo. It is designed to connect students,
+      entrepreneurs and business owners through one integrated
+      digital ecosystem.
+    </p>
+
+    <p>
+      The platform aims to bridge the gap between campus
+      entrepreneurship and the wider business environment by
+      providing digital tools, business visibility, mentorship,
+      learning opportunities and access to entrepreneurial support.
+    </p>
+
+    <h3>What Campus Enterprise Hub Offers</h3>
+
+    <ul>
+
+      <li>
+        <strong>Digital Marketplace:</strong>
+        A unified marketplace where approved businesses can
+        showcase their products and services, while students
+        can list items for resale. It creates an accessible
+        digital environment for discovering and promoting
+        products and services.
+      </li>
+
+      <li>
+        <strong>Affordable Business Advertising:</strong>
+        Advertising opportunities designed to help small
+        businesses, startups and entrepreneurs promote their
+        products and services, improve visibility and reach
+        potential customers.
+      </li>
+
+      <li>
+        <strong>Entrepreneurship Mentorship:</strong>
+        A mentorship system designed to connect aspiring
+        entrepreneurs with guidance, practical knowledge
+        and support to develop their business ideas.
+      </li>
+
+      <li>
+        <strong>Learning Centre:</strong>
+        Educational materials and learning resources that
+        help students and emerging entrepreneurs develop
+        business knowledge, entrepreneurial thinking
+        and practical skills.
+      </li>
+
+      <li>
+        <strong>Business and Career Opportunities:</strong>
+        Access to relevant opportunities, programmes,
+        initiatives and resources that can support personal
+        development and entrepreneurial growth.
+      </li>
+
+      <li>
+        <strong>Student Entrepreneurship:</strong>
+        A digital environment that encourages students
+        to identify business opportunities, develop ideas,
+        showcase their ventures and participate in the
+        entrepreneurial ecosystem.
+      </li>
+
+      <li>
+        <strong>Business Visibility and Promotion:</strong>
+        A platform through which businesses can establish
+        a digital presence and connect with a wider community
+        of potential customers.
+      </li>
+
+    </ul>
+
+    <h3>Vision and Expansion</h3>
+
+    <p>
+      Campus Enterprise Hub is being developed with a
+      mobile-friendly experience and an app-focused approach,
+      with the vision of making its services accessible
+      across web and mobile devices.
+    </p>
+
+    <p>
+      Its initial focus is Nasarawa State, with a broader
+      ambition to expand across Nigerian tertiary institutions
+      and the national business community.
+    </p>
+
+    <p>
+      The planned official launch is
+      <strong>1 January 2027</strong>.
+    </p>
+
+    <p>
+      CEH represents Suleiman's commitment to using technology
+      to support student entrepreneurship, business development,
+      innovation and economic opportunities.
+    </p>
+
+    <a
+      class="button"
+      href="https://campus-enterprise-hub-2.pages.dev/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Explore Campus Enterprise Hub
     </a>
 
   </section>
 
-  <section>
-    <h2>Professional Profiles</h2>
+  <!-- NSG AI -->
+  <section class="content-card">
+
+    <h2>NSG AI – Artificial Intelligence Initiative</h2>
 
     <p>
-      <a href="https://www.linkedin.com/in/suleiman-naim-a30a9a2aa">
+      Suleiman Naim Gambo is also developing
+      <strong>NSG AI</strong>, an artificial intelligence
+      initiative focused on making AI-powered digital
+      assistance more accessible.
+    </p>
+
+    <p>
+      Built around the vision
+      <strong>"One AI. Unlimited Possibilities"</strong>,
+      NSG AI reflects his interest in artificial intelligence,
+      digital transformation and emerging technologies.
+    </p>
+
+    <p>
+      The initiative forms part of his broader commitment
+      to exploring technology-driven solutions and
+      innovation.
+    </p>
+
+    <a
+      class="button"
+      href="https://nsgai.pages.dev/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Visit NSG AI
+    </a>
+
+  </section>
+
+  <!-- LEADERSHIP -->
+  <section class="content-card">
+
+    <h2>Leadership and Youth Development</h2>
+
+    <p>
+      Suleiman has been actively involved in student leadership,
+      youth mobilisation, organisational development and
+      student-focused initiatives.
+    </p>
+
+    <p>
+      He previously served as
+      <strong>Director of Special Duties, NANS JCC
+      Nasarawa State</strong>, contributing to student
+      leadership and organisational activities during his tenure.
+    </p>
+
+    <p>
+      He also served in other student-focused leadership
+      capacities, including entrepreneurship, skills acquisition
+      and organisational development initiatives.
+    </p>
+
+    <p>
+      He currently serves as
+      <strong>Chairman of ASK Students Movement</strong>,
+      an initiative focused on student engagement,
+      mobilisation, leadership development and youth participation.
+    </p>
+
+    <p>
+      His leadership philosophy centres on service,
+      responsibility, collective progress, innovation
+      and empowering young people to become active
+      contributors to society.
+    </p>
+
+  </section>
+
+  <!-- BOOK -->
+  <section class="book">
+
+    <h2>Author of Turning Campus Ideas Into Reality</h2>
+
+    <p class="gold">
+      Turning Campus Ideas Into Reality
+    </p>
+
+    <p>
+      <strong>
+        A Practical Guide for Nigerian Student Entrepreneurship
+        and Innovation.
+      </strong>
+    </p>
+
+    <p>
+      Published on 19 September 2026, while he was still
+      an undergraduate student, this book encourages students
+      to develop entrepreneurial thinking, identify opportunities
+      and explore practical innovation.
+    </p>
+
+    <p>
+      It provides an entrepreneurship-focused perspective
+      on transforming campus ideas into practical business
+      opportunities through innovation, mentorship and
+      entrepreneurial action.
+    </p>
+
+    <p>
+      Its central message is to empower students to recognise
+      their potential and turn ideas into meaningful outcomes.
+    </p>
+
+    <a
+      class="button"
+      href="turning-campus-ideas-into-reality.pdf"
+    >
+      Read the Book
+    </a>
+
+  </section>
+
+  <!-- PROFESSIONAL PROFILES -->
+  <section class="content-card links">
+
+    <h2>Professional and Social Profiles</h2>
+
+    <p>
+      <a
+        href="https://ng.linkedin.com/in/suleiman-naim-a30a9a2aa"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         LinkedIn
       </a>
     </p>
 
     <p>
-      <a href="https://www.facebook.com/profile.php?id=61571413841611">
+      <a
+        href="https://www.facebook.com/profile.php?id=61571413841611"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         Facebook
       </a>
     </p>
 
     <p>
-      <a href="https://www.instagram.com/ni_4042/">
+      <a
+        href="https://www.instagram.com/ni_4042/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         Instagram
       </a>
     </p>
-  </section>
-
-  <section>
-    <h2>Contact</h2>
-
-    <p>Email: naimsuleiman2@gmail.com</p>
 
     <p>
-      <a href="https://wa.me/2348118952721">
+      <a
+        href="https://github.com/naimsuleiman2-commits"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub
+      </a>
+    </p>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="content-card">
+
+    <h2>Contact</h2>
+
+    <p>
+      Email:
+      <a href="mailto:naimsuleiman2@gmail.com">
+        naimsuleiman2@gmail.com
+      </a>
+    </p>
+
+    <p>
+      <a
+        href="https://wa.me/2348118952721"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         Contact via WhatsApp
       </a>
     </p>
+
   </section>
 
 </main>
 
 <footer>
-  <p>© 2026 Comrade Suleiman Naim Gambo. All rights reserved.</p>
+
+  <p>
+    © 2026 Comrade Suleiman Naim Gambo.
+    All rights reserved.
+  </p>
+
+  <p>
+    Official Author, Entrepreneur and Professional Profile.
+  </p>
+
+  <p>
+    Leadership. Entrepreneurship. Innovation. Impact.
+  </p>
+
 </footer>
 
 </body>
